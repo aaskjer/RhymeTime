@@ -9,10 +9,10 @@
 Under your Streamer.bot base directory:
 
 ```
-Chat Games/RhymeTime/RT-settings.json        ← settings and every chat message
-Chat Games/RhymeTime/RT-wordbank.json        ← the three word banks
-Chat Games/RhymeTime/uiframework.layout.json ← your layout of the window: theme, renamed or hidden pages and fields
-UIFramework/lib/<version>/UIFramework.dll    ← the settings window, downloaded on first open
+Chat Games/RhymeTime/RT-settings.json                    ← settings and every chat message
+Chat Games/RhymeTime/RT-wordbank.json                    ← the three word banks
+Chat Games/RhymeTime/UIFramework/uiframework.layout.json ← your layout of the window: theme, renamed or hidden pages and fields
+UIFramework/lib/<version>/UIFramework.dll                ← the settings window, downloaded on first open
 ```
 
 Editing them by hand is never necessary — the settings window writes all of it.
@@ -56,8 +56,8 @@ the window again and answer `Yes`, or put the DLL from the
 Yes. The pencil at the bottom left switches to the customise mode: drag a field onto another to reorder it, onto a
 page in the rail to move it there, right-click for *Rename*, *Hide* and *Move to page*; pages can be renamed,
 reordered, given another icon or hidden the same way. The bar on top picks the accent colour, and *Reset layout*
-puts everything back. It all lives in `uiframework.layout.json` next to `RT-settings.json`, so an update of the
-game never undoes it. A hidden field keeps its value.
+puts everything back. It all lives in `UIFramework\uiframework.layout.json` next to `RT-settings.json`, so an
+update of the game never undoes it. A hidden field keeps its value.
 
 ***
 
