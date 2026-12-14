@@ -34,7 +34,7 @@ Eight pages sit on the rail down the left side. `Ctrl+1` to `Ctrl+8` jump betwee
 saves. Every field carries a tooltip, so hovering usually answers the question faster than this page
 does. The pencil at the bottom left opens the customise mode: rename, reorder, hide or move pages and
 fields by drag and drop or from their context menu, pick an accent colour, and the window keeps that
-layout in `uiframework.layout.json` next to the settings — through every update of the game.
+layout in `UIFramework\uiframework.layout.json` next to the settings — through every update of the game.
 
 Twitch, YouTube and Kick all play, always — there is nothing to switch on. Restrict the
 Streamer.bot commands if you want the game off a platform.
@@ -186,10 +186,10 @@ the page then shows the days already written and nothing new is added.
 The rules in short, and where the two files live:
 
 ```
-Chat Games/RhymeTime/RT-settings.json        ← everything on these pages, every chat line
-Chat Games/RhymeTime/RT-wordbank.json        ← the three word banks
-Chat Games/RhymeTime/uiframework.layout.json ← your layout of the window: theme, renamed or hidden pages and fields
-UIFramework/lib/<version>/UIFramework.dll    ← the settings window, downloaded on first open
+Chat Games/RhymeTime/RT-settings.json                    ← everything on these pages, every chat line
+Chat Games/RhymeTime/RT-wordbank.json                    ← the three word banks
+Chat Games/RhymeTime/UIFramework/uiframework.layout.json ← your layout of the window: theme, renamed or hidden pages and fields
+UIFramework/lib/<version>/UIFramework.dll                ← the settings window, downloaded on first open
 ```
 
 All of it sits under your Streamer.bot folder. Editing them by hand is never necessary — the settings
